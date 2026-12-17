@@ -51,3 +51,19 @@ Cuando revisas logs, verificas descargas o inspeccionas cadenas en auditorías y
 git clone https://github.com/Fernandez-Nico/hash-id.git
 cd hash-id
 chmod +x hash-id.sh
+```
+### Ejemplo de uso
+
+```bash
+# Pasar el hash como argumento
+./hash-id.sh 5d41402abc4b2a76b9719d911017c592
+
+# Modo interactivo (pide el valor al ejecutar)
+./hash-id.sh
+
+# Mostrar solo los candidatos (-q / --quiet)
+./hash-id.sh -q e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+
+# Ver ayuda
+./hash-id.sh --help
+```
